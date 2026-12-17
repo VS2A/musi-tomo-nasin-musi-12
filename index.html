@@ -199,9 +199,7 @@
       <p id="puzzleStatus" class="puzzleStatus" aria-live="polite"></p>
       <div class="overlayButtonRow">
         <button id="puzzleResetBtn" type="button">Clear</button>
-        <button id="puzzleCompleteBtn" type="button">Try answer</button>
-        <button id="puzzleExportGameBtn" type="button">Save game</button>
-        <button id="puzzleImportGameBtn" type="button">Load game</button>
+        <button id="puzzleCompleteBtn" type="button">Check</button>
         <button id="puzzleCloseBtn" type="button">Leave puzzle</button>
       </div>
     </div>
@@ -213,11 +211,11 @@
       <div id="levelCompleteEyebrow" class="overlayEyebrow">level complete</div>
       <h2 id="levelCompleteTitle">Level complete</h2>
       <p id="levelCompleteText">The level objectives are complete.</p>
-      <div id="campaignCompleteBadge" class="campaignCompleteBadge" hidden>🎉 Congratulations — all 120 glyphs recovered! 🎉</div>
+      <div id="campaignCompleteBadge" class="campaignCompleteBadge" hidden>Congratulations. all 120 glyphs recovered.</div>
       <div id="levelCompleteCount" class="overlayProgress">0 / 120 glyphs recovered</div>
       <div class="overlayButtonRow">
         <button id="continueLevelBtn" type="button">Continue to Level 2</button>
-        <button id="stayLevelBtn" type="button">Stay here</button>
+        <button id="stayLevelBtn" type="button">Stay</button>
       </div>
     </div>
   </div>
@@ -226,8 +224,8 @@
   <div id="resetConfirmOverlay" class="overlayScreen" hidden role="dialog" aria-modal="true" aria-labelledby="resetConfirmTitle">
     <div class="overlayCard resetConfirmCard">
       <div class="overlayEyebrow" id="resetConfirmEyebrow">confirm new game</div>
-      <h2 id="resetConfirmTitle">Start a new game?</h2>
-      <p id="resetConfirmText">Current saved progress will be erased and replaced with a fresh campaign start.</p>
+      <h2 id="resetConfirmTitle">Start new game?</h2>
+      <p id="resetConfirmText">Current saved progress will be erased and replaced with a freshly campaign start.</p>
       <div id="resetConfirmProgress" class="overlayProgress">0 / 120 glyphs recovered</div>
       <div class="overlayButtonRow">
         <button id="resetConfirmCancelBtn" type="button">Cancel</button>
