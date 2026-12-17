@@ -10019,16 +10019,16 @@
     if (campaignAdapter.isLevelComplete() && campaignAdapter.nextLevel?.()) {
       showMessage(`Level ${restoredLevelNo} complete. Use Continue to Level ${campaignAdapter.nextLevel().ordinal}.`);
     } else if (campaignAdapter.isLevelComplete() && !campaignAdapter.nextLevel?.()) {
-      showMessage('Campaign complete: 120 / 120 glyphs recovered.');
+      showMessage('Campaign complete: 120 OUT OF 120 glyphs recovered.');
       window.setTimeout(() => { if (!modalOpen) openLevelComplete(); }, 120);
     } else if (recoveredTestReset) {
       showMessage(`Level ${restoredLevelNo} has returned to its starting point.`);
     } else {
-      showMessage(restored ? `Welcome back. Your Level ${restoredLevelNo} progress has been restored.` : 'Campaign ready.');
+      showMessage(restored ? `Welcome!!!!! Your Level ${restoredLevelNo} progress has been restored.` : 'Campaign ready.');
     }
     if (!savesEnabled) window.setTimeout(()=>showMessage(isTpLanguage()
       ? 'musi sina li ken awen ala lon ilo ni. o awen e musi lon lipu.'
-      : 'Progress cannot be saved on this device. You can still download a game save.'),250);
+      : 'PARAIN STOP SAVING MY GAME. [You can still download a game save].'),250);
     const puzzleToRestore=state.activePuzzleId && campaignPuzzle(state.activePuzzleId);
     if (puzzleToRestore && !campaignSolved(puzzleToRestore.id)) {
       syncCampaignArea(puzzleToRestore.area);
@@ -10043,6 +10043,6 @@
 
   init().catch(err => {
     console.error('[game] initialization failed', err);
-    showMessage('The game could not initialize.');
+    showMessage('OH NO! Nikolay Atanasov and kijetesantakalu BROKE MY GAME!!!!!');
   });
 })();
