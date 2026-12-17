@@ -30,14 +30,14 @@
   const VIEW_W = 640;
   const VIEW_H = 360;
   const FOV = Math.PI / 3;
-  const MOVE_SPEED = 2.45;
-  const STRAFE_SPEED = 2.15;
-  const MOBILE_MOVE_SPEED = 1.55;
-  const MOBILE_STRAFE_SPEED = 1.38;
-  const ROTATE_SPEED = 1.9;
+  const MOVE_SPEED = 4;
+  const STRAFE_SPEED = 3;
+  const MOBILE_MOVE_SPEED = 2;
+  const MOBILE_STRAFE_SPEED = 2;
+  const ROTATE_SPEED = 2;
   const PLAYER_RADIUS = 0.18;
-  const INTERACT_DISTANCE = 1.55;
-  const MOBILE_INTERACT_DISTANCE = 1.78;
+  const INTERACT_DISTANCE = 3;
+  const MOBILE_INTERACT_DISTANCE = 4;
   const MAX_RAY_DISTANCE = 24;
   const NASIN_NANPA_FONT = 'NasinNanpaGame';
   const I18N = window.TokiPonaRoomsI18n || null;
@@ -331,9 +331,9 @@
         '############################'
       ],
       rooms: [
-        { areaId:'mazeA', name:'Maze dead end A', x1:12.7, y1:4.7, x2:13.9, y2:5.9, instruction:'o alasa e sitelen.', hint:'Marker 1 is at a true dead end.' },
-        { areaId:'mazeB', name:'Maze dead end B', x1:4.7, y1:10.7, x2:5.9, y2:11.9, instruction:'o alasa e sitelen.', hint:'Marker 2 is far from the first.' },
-        { areaId:'mazeC', name:'Maze dead end C', x1:16.7, y1:12.7, x2:17.9, y2:13.9, instruction:'o alasa e sitelen.', hint:'Marker 3 completes the maze set.' },
+        { areaId:'mazeA', name:'Maze game over A', x1:12.7, y1:4.7, x2:13.9, y2:5.9, instruction:'o alasa e sitelen.', hint:'Marker 1 is at a true maze over.' },
+        { areaId:'mazeB', name:'Maze game over B', x1:4.7, y1:10.7, x2:5.9, y2:11.9, instruction:'o alasa e sitelen.', hint:'Marker 2 is far from the first.' },
+        { areaId:'mazeC', name:'Maze game over C', x1:16.7, y1:12.7, x2:17.9, y2:13.9, instruction:'o alasa e sitelen.', hint:'Marker 3 completes the maze set.' },
         { areaId:'mazeInner', name:'Sealed maze chamber', x1:25.0, y1:7.0, x2:26.9, y2:7.95, instruction:'o lukin e nanpa.', hint:'Power elsewhere unlocks this delayed-return chamber.' },
         { areaId:'mazeHub', name:'Maze', x1:1, y1:1, x2:26.9, y2:15.9, instruction:'o alasa e sitelen tu wan.', hint:'Explore the branches and return to the marked entrance.' }
       ],
@@ -489,7 +489,7 @@
         '########################'
       ],
       rooms:[
-        {areaId:'l4Pump',name:'Pump Hall',x1:1,y1:1,x2:6.9,y2:6.9,instruction:'o pana e telo lon poki.',hint:'Use the two vessels to measure the target amount exactly.'},
+        {areaId:'l4Pump',name:'Pump Hall',x1:1,y1:1,x2:6.9,y2:6.9,instruction:'o pana e telo lon poki.',hint:'Use the two vessels to measure this target amount exactly.'},
         {areaId:'l4Junction',name:'Machine Junction',x1:8,y1:1,x2:14.9,y2:6.9,instruction:'o alasa e nasin tu.',hint:'After the reservoir is solved, Stackworks and the Codebreaker Lab can be tackled in either order.'},
         {areaId:'l4Stack',name:'Stackworks',x1:16,y1:1,x2:22.9,y2:6.9,instruction:'o tawa e leko sike.',hint:'Move the stack without ever placing a larger disc on a smaller disc.'},
         {areaId:'l4Code',name:'Codebreaker Lab',x1:1,y1:8,x2:6.9,y2:12.9,instruction:'o alasa e nasin pi sitelen tu tu.',hint:'Test symbol codes and use the exact/misplaced feedback.'},
@@ -532,7 +532,7 @@
         '############################'
       ],
       rooms:[
-        {areaId:'l5River',name:'River Dock',x1:1,y1:1,x2:7.9,y2:6.9,instruction:'o tawa e jan ale lon telo.',hint:'The boat carries you and one passenger; unsafe pairs cannot be left unattended.'},
+        {areaId:'l5River',name:'River Dock',x1:1,y1:1,x2:7.9,y2:6.9,instruction:'o tawa e jan ale lon telo.',hint:'The boat carries you and one passenger; unsafe pairs cannot be left unattended. Let's Be A Jan And Pack Up Soweli And Waso To The Right Side!'},
         {areaId:'l5Junction',name:'Transit Junction',x1:9,y1:1,x2:17.9,y2:6.9,instruction:'o alasa e nasin tu.',hint:'The Freight Bay and Sliding Gallery can be solved in either order.'},
         {areaId:'l5Slide',name:'Sliding Gallery',x1:19,y1:1,x2:26.9,y2:6.9,instruction:'o pona e leko tawa.',hint:'Slide numbered tiles into their ordered positions.'},
         {areaId:'l5Freight',name:'Freight Bay',x1:1,y1:8,x2:7.9,y2:13.9,instruction:'o pana e poki tawa ma ona.',hint:'Push the crates onto both marked bays.'},
