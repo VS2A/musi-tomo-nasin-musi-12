@@ -10024,11 +10024,11 @@
     } else if (recoveredTestReset) {
       showMessage(`Level ${restoredLevelNo} has returned to its starting point.`);
     } else {
-      showMessage(restored ? `Welcome!!!!! Your Level ${restoredLevelNo} progress has been restored.` : 'Campaign ready.');
+      showMessage(restored ? `Welcome. Your Level ${restoredLevelNo} progress has been restored.` : 'Campaign ready.');
     }
     if (!savesEnabled) window.setTimeout(()=>showMessage(isTpLanguage()
       ? 'musi sina li ken awen ala lon ilo ni. o awen e musi lon lipu.'
-      : 'PARAIN STOP SAVING MY GAME. [You can still download a game save].'),250);
+      : 'Game Autosave Failure. You can still download a game save].'),250);
     const puzzleToRestore=state.activePuzzleId && campaignPuzzle(state.activePuzzleId);
     if (puzzleToRestore && !campaignSolved(puzzleToRestore.id)) {
       syncCampaignArea(puzzleToRestore.area);
@@ -10043,6 +10043,6 @@
 
   init().catch(err => {
     console.error('[game] initialization failed', err);
-    showMessage('OH NO! Nikolay Atanasov and kijetesantakalu BROKE MY GAME!!!!!');
+    showMessage('Initialize Failure!');
   });
 })();
